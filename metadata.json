@@ -1,0 +1,5 @@
+{
+  "name": "AI Carousel Creator",
+  "description": "An application for influencers and creators to generate social media carousels from a topic or text. The app uses AI to create engaging slides with relevant information and imagery suggestions, limited to a maximum of 10 slides.",
+  "requestFramePermissions": []
+}
